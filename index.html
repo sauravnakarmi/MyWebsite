@@ -1,13 +1,392 @@
 <!DOCTYPE html>
-<html>
-    <title> My Webpage </title>
-    <body style="background-color: rgb(255, 187, 235);">
-        <h1 style="color:blue"> Welcome to My Webpage</h1>
-        <p style = "font-size: 25px;"> This is the beginning of Saurav And Maria's blog </p>
-        <br>
-        <a href="https://www.youtube.com/watch?v=wcwshp1NClk">check out my newest video!</a>
-        <br>
-        <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3anBwbWp1cmpic3M5b240aWV3dm5oOHIwMXJzOW1zYmZqdjVjc2R0OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7ZoMAYSgQJ8oe5gCYE/giphy.gif">
-    </img>
-    </body>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saurav and Mariri's Blog</title>
+
+<link rel="stylesheet" href="https://unpkg.com/7.css">
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="desktop">
+<div class="window active">
+
+<div class="title-bar">
+<div class="title-bar-text">Blog.uwu</div>
+<div class="title-bar-controls">
+<button aria-label="Minimize"></button>
+<button aria-label="Maximize"></button>
+<button aria-label="Close"></button>
+</div>
+</div>
+
+<div class="window-body">
+
+<div class="browser-bar">
+
+<!-- TOP ROW -->
+<div class="track-row">
+
+<div class="track-scroll">
+<span id="trackName">Loading…</span>
+</div>
+
+</div>
+
+<div class="control-row">
+
+<div class="nav-buttons">
+<button class="nav-btn" id="prev"><img src="media/back.png"></button>
+<button class="nav-btn" id="play"><img src="media/play.png"></button>
+<button class="nav-btn" id="next"><img src="media/forward.png"></button>
+</div>
+
+<span id="timer">0:00 / 0:00</span>
+
+<input type="range" id="progress" min="0" max="100" value="0">
+
+<div class="volume-wrap">
+<img src="media/volume.png" class="volume-icon">
+<input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+</div>
+
+</div>
+</div>
+
+
+</div>
+
+<!-- Capsule -->
+<div class="capsule">
+
+<div class="tabs">
+<div class="tab active" data-tab="home">
+  <img src="../media/icons/home.gif">
+  <span>Home</span>
+</div>
+<div class="tab" data-tab="blog">
+  <img src="../media/icons/blog.gif">
+  <span>Blog</span>
+</div>
+<div class="tab" data-tab="guestbook">
+  <img src="../media/icons/guestbook.gif">
+  <span>Guest Book</span>
+</div>
+<div class="tab" data-tab="birthday">
+  🎁 Birthday Gift
+</div>
+
+</div>
+
+<div class="capsule-body">
+
+<!-- Sidebar -->
+<div class="sidebar">
+<img src="media/profile.png" class="profile-pic">
+<h2>Maria and Saurav</h2>
+<p class="subtitle">
+  mood: silly <img src="media/gifs/freaky.gif" class="mood-inline"><br>
+  energy: high <img src="media/gifs/energy.gif" class="mood-inline"><br>
+  status: chud maxxing <img src="media/gifs/status.gif" class="mood-inline">
+</p>
+
+<div class="social-circles">
+
+  <a href="#" class="circle-btn">
+    <img src="media/icons/instagram.png">
+  </a>
+
+  <a href="#" class="circle-btn">
+    <img src="media/icons/twitter.png">
+  </a>
+
+  <a href="#" class="circle-btn">
+    <img src="media/icons/email.png">
+  </a>
+
+</div>
+</div>
+
+<!-- Main -->
+<div class="main">
+<div class="main-card">
+
+<div class="scroll-view">
+
+<div class="tab-content active" id="home">
+
+<div class="buttons-n-blinkers">
+  <div class="play" id="marquee">
+    <img src="media/blinkies/b1.gif">
+    <img src="media/blinkies/b2.gif">
+    <img src="media/blinkies/b3.gif">
+    <img src="media/blinkies/b4.gif">
+    <img src="media/blinkies/b5.gif">
+    <img src="media/blinkies/b6.gif">
+  </div>
+</div>
+
+<h1 class="main-title">
+  <img src="media/gifs/header.gif" class="title-gif">
+  Welcome to Saurav and Maria's Blog! (◕ᴗ◕✿)
+  <img src="media/gifs/header.gif" class="title-gif">
+</h1>
+
+
+
+<div class="hero-banner">
+<img src="media/banner.jpg">
+</div>
+
+
+<p>Welcome to our little corner of the internet ✧
+This site is run by Saurav & Maria. Two chuds attempting to level up, document the chaos, and romanticize the process along the way. 
+Think of this as a digital scrapbook meets my space profile meets late-night AIM stauts update. 
+We’re blogging about what we’re building, what we’re learning, and what we’re failing at. 
+We miss when the internet felt like people decorating their own rooms instead of performing on a stage. 
+The internet felt more fun in the 2000s we’re bringing a little of that energy back.</p>
+
+<p>We appreciate people commenting and interacting with our posts. Our goal is to make our own personal community that aims to foster growth so we'd appreciate it if 
+  you'd sign our guest book before you leave!
+
+</p>
+
+
+
+</div>
+
+<div class="tab-content" id="blog">
+<h1>Blog</h1>
+<p>Blog content…</p>
+</div>
+
+<div class="tab-content" id="guestbook">
+<h1>Guest Book</h1>
+<p>Guest Book content…</p>
+</div>
+
+<div class="tab-content" id="birthday">
+
+<h1>The Tale of Princess Maria Chapter 3</h1>
+
+<div id="storyContainer" class="story"></div>
+
+<div id="storyPrompt" class="story-prompt">
+  click to continue
+</div>
+
+</div>
+
+
+<div class="tab-content" id="gallery">
+<h1>Gallery</h1>
+<p>Gallery content…</p>
+
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+</div>
+
+<div class="tabs">
+  <div class="tab active">Start</div>
+</div>
+
+
+</div>
+
+
+</div>
+
+<!-- Taskbar -->
+
+</div>
+</div>
+
+<audio id="audio"></audio>
+
+<audio id="modemSound" preload="auto">
+  <source src="media/modem.mp3" type="audio/mpeg">
+</audio>
+
+
+<script src="player.js"></script>
+
+<audio id="alarmSound" src="media/alarm.mp3" loop></audio>
+
+<div class="widget app-window" id="clockWidget">
+
+
+  <div class="widget-title">Pomodoro Clock</div>
+
+  <div class="ring-container">
+
+<svg width="120" height="120">
+
+<circle
+cx="60"
+cy="60"
+r="52"
+stroke="rgba(255,255,255,.25)"
+stroke-width="8"
+fill="none"/>
+
+<circle
+id="progressRing"
+cx="60"
+cy="60"
+r="52"
+stroke="url(#grad)"
+stroke-width="8"
+fill="none"
+stroke-linecap="round"
+transform="rotate(-90 60 60)"
+/>
+
+<defs>
+<linearGradient id="grad">
+<stop offset="0%" stop-color="#7fd7ff"/>
+<stop offset="100%" stop-color="#0033ff"/>
+</linearGradient>
+</defs>
+
+</svg>
+
+<div class="ring-time" id="clockText">25:00</div>
+
+</div>
+
+
+  <div class="pomodoro-controls">
+    <button id="startPom">Start</button>
+    <button id="resetPom">Reset</button>
+    <button id="stopAlarm">Stop</button>
+  </div>
+
+</div>
+
+<div class="widget app-window" id="taskWidget">
+
+
+  <div class="widget-title">Tasks</div>
+
+  <div class="task-section">
+    <input id="taskInput" placeholder="New task…">
+    <button id="addTask">Add</button>
+    <ul id="taskList"></ul>
+  </div>
+
+</div>
+
+
+<div class="desktop-icons">
+
+  <div class="icon" id="noteStack">
+    📝
+    <span>Stickies</span>
+  </div>
+
+  <div class="icon" data-app="clockWidget">
+    ⏱
+    <span>Pomodoro</span>
+  </div>
+
+  <div class="icon" data-app="taskWidget">
+    📋
+    <span>Checklist</span>
+  </div>
+
+<div class="icon disabled" id="mailIcon" data-app="mailWidget">
+  💌
+  <span>Mail</span>
+</div>
+
+<audio id="mailSound" src="mail.mp3"></audio>
+
+
+
+  <div class="widget app-window" id="mailWidget">
+
+  <div class="widget-title">Inbox</div>
+
+  <div class="mail-body">
+    💌 You have 1 new message
+  </div>
+
+  <div id="valentineCard">
+
+  <div class="card-inner">
+
+    <h2 id="valQuestion">
+      Will you be my Valentine? ❤️
+    </h2>
+
+    <div class="val-buttons">
+      <button id="yesBtn">Yes</button>
+      <button id="noBtn">No</button>
+    </div>
+
+  </div>
+
+</div>
+
+</div>
+
+
+
+
+
+  
+
+
+</div>
+
+</div>
+
+
+<img id="pet" src="media/pet.gif">
+
+<div id="heartExplosion"></div>
+
+<audio id="stingSound" src="media/sting.mp3"></audio>
+
+<div id="bossArena">
+
+  <div id="arenaBox">
+    <div id="player"></div>
+  </div>
+
+</div>
+
+<div id="bossIntro">THE FINAL TEST</div>
+
+<div id="victoryScreen">
+  <div class="victory-text">
+    ❤️ Happy Valentine’s Day! ❤️
+    <br><br>
+    <button id="restartBtn">Close</button>
+  </div>
+</div>
+
+</body>
 </html>
