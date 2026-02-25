@@ -171,12 +171,18 @@ The internet felt more fun in the 2000s we’re bringing a little of that energy
 
 <div class="tab-content" id="birthday">
 
-<h1>The Tale of Princess Maria Chapter 3</h1>
+<h1>The Tale of Princess Maria</h1>
+<div id="chapterSelector" class="chapter-selector">
+  <h2>Select Chapter</h2>
+  <button class="chapter-btn" data-chapter="0">Chapter 1</button>
+  <button class="chapter-btn" data-chapter="1">Chapter 2</button>
+  <button class="chapter-btn" data-chapter="2">Chapter 3</button>
+</div>
 
-<div id="storyContainer" class="story"></div>
-
-<div id="storyPrompt" class="story-prompt">
-  click to continue
+<div id="storyWrapper" style="display:none;">
+  <div id="storyContainer" class="story"></div>
+  <div id="storyPrompt" class="story-prompt">click to continue</div>
+  <button id="backToChapters">← Back to Chapters</button>
 </div>
 
 </div>
